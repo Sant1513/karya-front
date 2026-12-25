@@ -1,0 +1,15 @@
+# A front door for Karya on Netlify: every address is forwarded to Karya's /karya-app path on the tunnel that reaches the PC it runs on.
+# Karya itself decides who may see what: a signed-out visitor gets the sign-in page, forms, approval links and webhooks, nothing else.
+[build]
+  publish = "public"
+
+[[redirects]]
+  from = "/*"
+  to = "https://abhishesh.tail66d6e3.ts.net:8443/karya-app/:splat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
