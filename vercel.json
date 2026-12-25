@@ -1,0 +1,19 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": "public",
+  "headers": [
+    { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+  ],
+  "rewrites": [
+    { "source": "/form/:path*", "destination": "https://abhishesh.tail66d6e3.ts.net:8443/form/:path*" },
+    { "source": "/task/:path*", "destination": "https://abhishesh.tail66d6e3.ts.net:8443/task/:path*" },
+    { "source": "/resume/:path*", "destination": "https://abhishesh.tail66d6e3.ts.net:8443/resume/:path*" },
+    { "source": "/webhook/:path*", "destination": "https://abhishesh.tail66d6e3.ts.net:8443/webhook/:path*" },
+    { "source": "/styles.css", "destination": "https://abhishesh.tail66d6e3.ts.net:8443/styles.css" },
+    { "source": "/fonts/:path*", "destination": "https://abhishesh.tail66d6e3.ts.net:8443/fonts/:path*" },
+    { "source": "/brand/:path*", "destination": "https://abhishesh.tail66d6e3.ts.net:8443/brand/:path*" }
+  ]
+}
